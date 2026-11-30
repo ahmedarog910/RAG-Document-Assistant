@@ -1,0 +1,44 @@
+﻿question,answer,sources,response_time
+What is Python?,"According to the provided context, Python is a high-level, interpreted programming language.
+
+Source filenames used in the answer:
+
+1. python_basics.txt (Source 1 and Source 2)","python_basics.txt, rag_basics.txt",4.26
+What are Python data types?,"According to the provided context, Python data types include:
+
+* Integers
+* Floats
+* Strings
+* Booleans
+
+These data types are mentioned in Source 1: python_basics.txt.
+
+I could not find any further information on Python data types in the provided context.","python_basics.txt, machine_learning.txt",4.46
+Explain supervised learning.,"Supervised learning is a type of machine learning where the system learns from labeled training data. It predicts discrete categories or continuous values based on the input data. The system is trained on labeled data, and then it can make predictions on new, unseen data.
+
+Source: [Source 1: machine_learning.txt]","machine_learning.txt, computer_vision.txt, deep_learning.txt",5.48
+What is overfitting?,"Overfitting happens when a model learns training data too closely and performs poorly on new data.
+
+Source filenames used in the answer:
+
+* machine_learning.txt","machine_learning.txt, deep_learning.txt, rag_basics.txt",3.21
+What is a convolutional neural network?,"A convolutional neural network (CNN) is a type of neural network that is widely used in computer vision. It is commonly used for image-related tasks.
+
+Source filenames used in the answer: [Source 2: computer_vision.txt]","deep_learning.txt, computer_vision.txt",4.53
+What is YOLO?,"YOLO is a family of real-time object detection models.
+
+Source filenames used in the answer: computer_vision.txt, computer_vision.txt","computer_vision.txt, deep_learning.txt",2.32
+What are embeddings?,"According to the provided context, embeddings are represented as numerical vectors that store text, and they support similarity search. This information is mentioned in both Source 1 and Source 2.
+
+Source filenames used in the answer: rag_basics.txt (Source 1 and Source 2)",rag_basics.txt,5.51
+How does a vector database work?,"A vector database stores embeddings and supports similarity search.
+
+Source filenames used in the answer: rag_basics.txt","rag_basics.txt, machine_learning.txt",2.28
+What is chunking?,"Chunking is a technique used in RAG systems to divide documents into smaller pieces called chunks, making document retrieval more efficient.
+
+Source filenames used in the answer: rag_basics.txt, deep_learning.txt","rag_basics.txt, deep_learning.txt",3.83
+What is Retrieval Augmented Generation?,"RETRIEVAL AUGMENTED GENERATION
+
+According to the provided context, Retrieval Augmented Generation (RAG) is a system that combines information retrieval with text generation. It retrieves relevant information from an external knowledge source before generating an answer.
+
+Source filenames used in the answer: rag_basics.txt (all three instances)",rag_basics.txt,4.25

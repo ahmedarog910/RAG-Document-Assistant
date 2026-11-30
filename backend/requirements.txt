@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+chromadb
+sentence-transformers
+ollama
+python-dotenv
+pypdf
+pandas
+numpy
+
+streamlit
+requests
+
+pytest
+httpx
